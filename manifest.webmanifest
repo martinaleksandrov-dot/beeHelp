@@ -1,0 +1,15 @@
+{
+  "name": "MY APIARY – Пчеларски дневник",
+  "short_name": "MY APIARY",
+  "description": "Личен офлайн дневник за пчелари",
+  "lang": "bg",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6f2",
+  "theme_color": "#244b37",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
